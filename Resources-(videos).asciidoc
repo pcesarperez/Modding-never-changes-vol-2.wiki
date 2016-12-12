@@ -1,1 +1,8 @@
-Stub.
+These are the videos used to get inspiration throughout the writing of this guide.
+
+* https://www.youtube.com/playlist?list=PLWMvEg2LxwXbtc-mZT_H9pOwhIdOcMcn9[Mod Organizer for Fallout 3] (playlist; 7 videos), by https://www.youtube.com/user/ar15nurse[Dirty Weasel Media].
+* https://www.youtube.com/playlist?list=PLE7DlYarj-DcLS9LyjEqOJwFUQIIQewcK[Mod Organizer] (playlist; 10 videos), by https://www.youtube.com/user/GophersVids[Gopher].
+* https://www.youtube.com/playlist?list=PL4turVkHE168Yyj8g9k_s9GCCvW0f_apX[Fallout 3 Mod Organizer] (playlist; 12 videos), by https://www.youtube.com/user/MrXuul[Xuul].
+* https://www.youtube.com/watch?v=CqFCLrYn30c[LOOT : Load Order Optimisation Tool : Start to Finish] (25:19), by https://www.youtube.com/channel/UCF1Qkw7OUG4JmIrw1QI-oWg[GamerPoets].
+* https://www.youtube.com/watch?v=7yxhRuXqvRA[LOOT v0.7.0 for Mod Organizer: Updating and Installation] (20:49), by https://www.youtube.com/channel/UCZ2wPI0mwsP29JKYh6mY0Yg[Dirty Weasel Media].
+* https://www.youtube.com/watch?v=2F19Do8HAl4[xEdit : TES5Edit , FO4Edit, ect... : Start to Finish : 1.0] (23:12), by https://www.youtube.com/channel/UCF1Qkw7OUG4JmIrw1QI-oWg[GamerPoets].

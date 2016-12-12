@@ -1,1 +1,7 @@
-Stub.
+Welcome to the _Modding never changes, vol. 2_ wiki!
+
+In this wiki you will find a bit of useful information I have used throughout the creation of this book, guide, or whatever it is (I am not entirely sure by now).
+
+In the side bar to the right, labeled "Pages", you will find links to the https://github.com/pcesarperez/Modding-never-changes-vol-2/wiki/Changelog[changelog of the book], explaining what is in each chapter, and what is not. There is a https://github.com/pcesarperez/Modding-never-changes-vol-2/wiki/Mod-list[list of mods] included in the guide, in alphabetical order, for your viewing pleasure, and there are specific pages for the valuable resources I have used: https://github.com/pcesarperez/Modding-never-changes-vol-2/wiki/Resources-(videos)[videos], https://github.com/pcesarperez/Modding-never-changes/wiki/Resources-(guides)[guides] and https://github.com/pcesarperez/Modding-never-changes-vol-2/wiki/Resources-(tools)[tools].
+
+Finally there is a https://github.com/pcesarperez/Modding-never-changes-vol-2/wiki/Roadmap[roadmap].
