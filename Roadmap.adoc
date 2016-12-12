@@ -1,0 +1,69 @@
+In the first volume, I hadn't a clear roadmap of the guide, except in my head. And my head is a bit fuzzy most of the time.
+
+This time I wanted to do things right from the beginning, and a lot of planning effort has been made. However, following the planning to the letter is another story and shall be told another time.
+
+Milestone 1 (done)::
+Basic research. I evaluated a lot of mods, some of them completely new (regarding the volume 1).
+
+Milestone 2 (done)::
+Complete modding of the game using Mod Organizer, creating one profile for each chapter of the guide.
+
+Milestone 3 (done)::
+Planning of each chapter, with a complete list of mods and their stacking in Mod Organizer.
+
+Milestone 4 (done)::
+Creation of the basic infrastructure, copying it from volume 1 and making the necessary adjustments. Wiki pages are included.
+
+Milestone 5 (in progress)::
+Write the introductory chapters.
+
+Milestone 6::
+Write chapter *DEFCON 00 (Vanilla)*.
+
+Milestone 7::
+Write chapter *DEFCON 01 (Bug Fixes and Performance)*.
+
+Milestone 8::
+Write chapter *DEFCON 02 (User Interface)*.
+
+Milestone 9::
+Write chapter *DEFCON 03 (Refined User Interface)*.
+
+Milestone 10::
+Write chapter *DEFCON 04 (Sounds and Music)*.
+
+Milestone 11::
+Write chapter *DEFCON 05 (Gameplay Overhauls)*.
+
+Milestone 12::
+Write chapter *DEFCON 06 (New and Improved Weapons)*.
+
+Milestone 13::
+Write chapter *DEFCON 07 (New Playstyles)*.
+
+Milestone 14::
+Write chapter *DEFCON 08 (New and Improved Places)*.
+
+Milestone 15::
+Write chapter *DEFCON 09 (Quests)*.
+
+Milestone 16::
+Write chapter *DEFCON 10 (Ambient and Weather)*.
+
+Milestone 17::
+Write chapter *DEFCON 11 (Lighting)*.
+
+Milestone 18::
+Write chapter *DEFCON 12 (People)*.
+
+Milestone 19::
+Write chapter *DEFCON 13 (Terrain and DLC Textures)*.
+
+Milestone 20::
+Write chapter *DEFCON 14 (Clutter, Furniture and Particle Textures)*.
+
+Milestone 21::
+Write chapter *DEFCON 15 (Weapon textures)*.
+
+Milestone 22::
+Write final chapter.
