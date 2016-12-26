@@ -1,0 +1,13 @@
+We just need four tools to get the job done:
+
+http://www.nexusmods.com/skyrim/mods/1334/[Mod Organizer]::
+This is the best tool out there to mod Bethesda's Games. Period.
+
+https://loot.github.io/[LOOT]::
+Installing mods on Bethesda games can be a pain in the ass, especially if you try to install a lot of possibly-colliding mods. This tool keeps the load order straight.
+
+http://www.nexusmods.com/fallout4/mods/2737/[xEdit]::
+_Fallout 3_ itself comes out-of-the-box with certain errors in the main and DLC files, and this tool comes in handy to correct them. Besides, this is **THE** tool to create a merged patch to run the game with an absurd amount of mods.
+
+http://www.nexusmods.com/fallout3/mods/11336/[Wrye Flash]::
+A tool to create bashed patches, useful to avoid crashes in-game.

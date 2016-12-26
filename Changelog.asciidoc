@@ -1,0 +1,49 @@
+== (v0.27) [26/12/2016] Added chapter "Conventions used in this guide".
+
+Added a new chapter, written from scratch, with the conventions used in the guide. Each recurring item will be easily recognizable.
+
+== (v0.26) [24/12/2016] Added chapter "The tools we need".
+
+Added a new chapter, written from scratch, with the list of tools that are going to be used throughout the modding process.
+
+== (v0.25) [18/12/2016] Added chapter "Functional vs. Technical".
+
+This chapter has been recycled from volume 1, making the necessary adjustments related to Mod Organizer.
+
+== (v0.24) [18/12/2016] Minor adjustments in acknowledgments section.
+
+Added the title of Kelmych's guide to chapter "Acknowledgments".
+
+== (v0.23) [18/12/2016] Real objectives explained.
+
+Added a paragraph in the chapter "Introduction" to explain the real objectives of the guide.
+
+== (v0.22) [18/12/2016] Added chapter "Why Mod Organizer?".
+
+Completed chapter "Why Mod Organizer?". This is a brand new chapter, explaining why I chose MO as my main tool in this guide.
+
+== (v0.21) [14/12/2016] Added chapter "Introduction".
+
+Completed the chapter "Introduction", with a completely different approach from the first volume.
+
+Also added a new "Acknowledgments" chapter, with links to resources and authors. The complete list of resources will be at the end of the document, in a more detailed format.
+
+Finally, added chapter "Metacrap", mostly copied from volume 1. Information about fonts and other resources is hidden until styles are added, in the final milestones.
+
+== (v0.2) [13/12/2016]
+
+I have trimmed the document to leave a skeleton of the introductory chapters. This will be our workbase.
+
+Modified `.gitignore` to add the HTML header of the document, which was not under version control.
+
+== (v0.11) [13/12/2016]
+
+Removed the stylesheet to focus on the content first. Styles will be the last thing to consider in the guide.
+
+Renaming of the main guide document to use the `.adoc` extension instead of the non-recommended `.asciidoc` extension.
+
+Minor adjustments to the README file to differentiate it from the first volume version.
+
+== (v0.1) [11/12/2016] Basic structure and repo creation.
+
+Using the contents of the first volume, I have created the basic structure of the guide, including a functional table of contents. There is no real content yet, and there are a lot of fixes incoming to get rid of the inaccuracies copied from volume 1.
