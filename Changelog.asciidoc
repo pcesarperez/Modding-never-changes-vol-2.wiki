@@ -1,3 +1,11 @@
+== (v0.31) [27/12/2016] Added sub-chapter about LOOT.
+
+We have finished the first sub-chapter in the chapter "Installing the tools". This chapter is about LOOT, the Load Order Optimisation Tools.
+
+== (v0.3) [27/12/2016] Added chapter "Installing the game".
+
+The first chapter about DEFCON 00 profile (Vanilla game) is finished. It has been improved from the volume 1, adding some content to show exactly which kind of setup we want for the game.
+
 == (v0.27) [26/12/2016] Added chapter "Conventions used in this guide".
 
 Added a new chapter, written from scratch, with the conventions used in the guide. Each recurring item will be easily recognizable.
