@@ -1,3 +1,7 @@
+== (v0.32) [29/12/2016] Added sub-chapter about xEdit.
+
+We have a new sub-chapter explaining how to install xEdit to manage the game plugins.
+
 == (v0.31) [27/12/2016] Added sub-chapter about LOOT.
 
 We have finished the first sub-chapter in the chapter "Installing the tools". This chapter is about LOOT, the Load Order Optimisation Tools.
