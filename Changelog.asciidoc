@@ -1,3 +1,7 @@
+== (v0.33) [29/12/2016] Added sub-chapter about Wrye Flash.
+
+We have a new sub-chapter explaining how to install Wrye Flash to create bashed patches for our mod stack.
+
 == (v0.32) [29/12/2016] Added sub-chapter about xEdit.
 
 We have a new sub-chapter explaining how to install xEdit to manage the game plugins.
