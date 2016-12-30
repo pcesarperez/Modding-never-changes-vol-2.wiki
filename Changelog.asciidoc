@@ -1,3 +1,7 @@
+== (v0.36) [30/12/2016] Added tutorial videos in the sub-chapters about installing the tools.
+
+The chapters about installing the tools were a bit curt, so I have added some videos explaining the nature of the tools, except for Wrye Flash.
+
 == (v0.35) [30/12/2016] Added instructions to remove a spurious template bashed patch.
 
 Wrye Flash adds an spurious template bashed patch when run in standalone mode. We forgot to get rid of that file.
