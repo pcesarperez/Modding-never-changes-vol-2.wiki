@@ -1,3 +1,7 @@
+== (v0.34) [30/12/2016] Added sub-chapter about Mod Organizer.
+
+At last! We have installed MO, although the integration between all the tools will be addressed in the next chapter.
+
 == (v0.33) [29/12/2016] Added sub-chapter about Wrye Flash.
 
 We have a new sub-chapter explaining how to install Wrye Flash to create bashed patches for our mod stack.
