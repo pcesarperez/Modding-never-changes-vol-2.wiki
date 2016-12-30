@@ -1,3 +1,7 @@
+== (v0.35) [30/12/2016] Added instructions to remove a spurious template bashed patch.
+
+Wrye Flash adds an spurious template bashed patch when run in standalone mode. We forgot to get rid of that file.
+
 == (v0.34) [30/12/2016] Added sub-chapter about Mod Organizer.
 
 At last! We have installed MO, although the integration between all the tools will be addressed in the next chapter.
