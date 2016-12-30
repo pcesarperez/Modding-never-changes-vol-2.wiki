@@ -1,3 +1,9 @@
+== (v0.37) [30/12/2016] Added sub-chapter "Creating a proper shortcut".
+
+With all the tools installed in the previous chapters, we are starting to stitch them together, using MO to have a full-fledged modding environment, ready for action.
+
+The first sub-chapter is about having a proper shortcut to run MO.
+
 == (v0.36) [30/12/2016] Added tutorial videos in the sub-chapters about installing the tools.
 
 The chapters about installing the tools were a bit curt, so I have added some videos explaining the nature of the tools, except for Wrye Flash.
