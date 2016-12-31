@@ -1,3 +1,7 @@
+== (v0.38) [31/12/2016] Added sub-chapter "Mod Organizer basic setup".
+
+In this chapter we are starting with the real deal. Mod Organizer is configured to launch the Vanilla version of the game.
+
 == (v0.37) [30/12/2016] Added sub-chapter "Creating a proper shortcut".
 
 With all the tools installed in the previous chapters, we are starting to stitch them together, using MO to have a full-fledged modding environment, ready for action.
