@@ -1,3 +1,9 @@
+== (v0.39) [01/01/2017] Added sub-chapter "Integrating LOOT with Mod Organizer".
+
+This sub-chapter shows how to launch LOOT from MO with no hassles.
+
+I have also added titles to all images (although Asciidoctor only applies titles to inline images) and added a new chapter stub to disable the "Sort" button in MO.
+
 == (v0.38) [31/12/2016] Added sub-chapter "Mod Organizer basic setup".
 
 In this chapter we are starting with the real deal. Mod Organizer is configured to launch the Vanilla version of the game.
