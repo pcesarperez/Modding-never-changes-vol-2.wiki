@@ -1,3 +1,7 @@
+== (v0.39.1) [02/01/2017] Added sub-chapter "Disabling the 'Sort' button".
+
+After giving some thought to it, I decided to get rid of the built-in sort functionality in MO. This chapter explains how.
+
 == (v0.39) [01/01/2017] Added sub-chapter "Integrating LOOT with Mod Organizer".
 
 This sub-chapter shows how to launch LOOT from MO with no hassles.
