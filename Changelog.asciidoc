@@ -1,3 +1,7 @@
+== (v0.39.2) [02/01/2017] Added sub-chapter "Integrating xEdit with Mod Organizer".
+
+Like we did with LOOT before, we show how to integrate xEdit with Mod Organizer.
+
 == (v0.39.1) [02/01/2017] Added sub-chapter "Disabling the 'Sort' button".
 
 After giving some thought to it, I decided to get rid of the built-in sort functionality in MO. This chapter explains how.
