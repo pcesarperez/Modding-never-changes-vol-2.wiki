@@ -1,3 +1,7 @@
+== (v0.4.0) [07/01/2017] Added "DEFCON 01 (Bug Fixes and Performance)" chapter introduction.
+
+At the beginning of each grand chapter we will write a brief introduction, pointing out where we want to get, and the chapter skeleton, with all sub-chapter titles in place.
+
 == (v0.39.3) [07/01/2017] Added sub-chapter "Integrating Wrye Flash with Mod Organizer".
 
 This is the last tool we have to integrate with Mod Organizer before starting the actual modding process.
