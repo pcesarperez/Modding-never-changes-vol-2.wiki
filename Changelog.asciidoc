@@ -1,3 +1,7 @@
+== (v0.4.1) [07/01/2017] Added sub-chapter "Creating the profile".
+
+This chapter describes how to create the DEFCON 01 profile copying it from the DEFCON 00 profile.
+
 == (v0.4.0) [07/01/2017] Added "DEFCON 01 (Bug Fixes and Performance)" chapter introduction.
 
 At the beginning of each grand chapter we will write a brief introduction, pointing out where we want to get, and the chapter skeleton, with all sub-chapter titles in place.
