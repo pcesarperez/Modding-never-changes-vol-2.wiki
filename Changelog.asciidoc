@@ -1,3 +1,7 @@
+== (v0.39.3) [07/01/2017] Added sub-chapter "Integrating Wrye Flash with Mod Organizer".
+
+This is the last tool we have to integrate with Mod Organizer before starting the actual modding process.
+
 == (v0.39.2) [02/01/2017] Added sub-chapter "Integrating xEdit with Mod Organizer".
 
 Like we did with LOOT before, we show how to integrate xEdit with Mod Organizer.
