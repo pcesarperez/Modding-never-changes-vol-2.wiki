@@ -1,3 +1,9 @@
+== (v0.4.4) [22/01/2017] Added sub-chapter "Cleaning up the master files".
+
+This has been a long chapter.
+
+The original chapter in the first volume was much, much simpler than this, due to the fact that our data folder should be unsullied. However, I am happy, since the process is very thoroughly described (I think).
+
 == (v0.4.3) [22/01/2017] Added sub-chapter "Enabling access to 4 GB+ of memory".
 
 This chapter has been mostly copied from volume 1, with minor modifications.
