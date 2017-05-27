@@ -1,13 +1,123 @@
-In order to compile the guide into HTML5 you will need the following tools (each version number, as of this writing; your mileage may vary):
+== First things first
 
-* https://rvm.io[Ruby Version Manager] (RVM), version 1.26.0.
-* https://www.ruby-lang.org[Ruby] 2.3.1, installed through RVM.
+In order to compile the book you will need a viable \*nix system. I am using https://msdn.microsoft.com/commandline/wsl/about[Bash on Ubuntu on Windows] under Windows 10 to get the job done.
+
+You can follow https://www.herebedragons.io/bashing-windows[this guide about installing WSL (Windows Subsystem for Linux)] by Jan De Dobbeleer to put the environment up and running.
+
+
+== The tools we need
+
+Several tools are used to compile the guide into HTML5 (as of this writing, these are the version numbers; your mileage may vary):
+
+* https://rvm.io[Ruby Version Manager] (RVM), version 1.29.1.
+* https://www.ruby-lang.org[Ruby] 2.4.0, installed through RVM.
 * https://rubygems.org/gems/asciidoctor[Asciidoctor Ruby gem], version 1.5.5.
-* https://maven.apache.org[Apache Maven], version 3.0.5.
-* https://rubygems.org/gems/bundler[Bundler Ruby Gem], version 1.13.6.
+* https://maven.apache.org[Apache Maven], version 3.3.9.
+* https://rubygems.org/gems/bundler[Bundler Ruby Gem], version 1.15.0.
 * https://github.com/asciidoctor/asciidoctor-stylesheet-factory[Asciidoctor Stylesheet Factory].
 
-Take into account that you will need a \*nix system to install this tools. I am using https://msdn.microsoft.com/commandline/wsl/about[Bash on Ubuntu on Windows] under Windows 10 to get the job done.
+
+== Environment setup
+
+Once you have WSL installed, these are the steps you need to perform in order to install the full toolset.
+
+. Navigate to your home folder, via `cd` command.
+. Execute the following command to install the public key needed to run RVM:
++
+----
+gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+----
+. Install RVM along with the latest stable version of Ruby:
++
+----
+\curl -sSL https://get.rvm.io | bash -s stable --ruby
+----
+. Take note of the Ruby version installed. As of this writing, the latest version is 2.4.0.
+. Edit your `\~/.bashrc` file with your favorite text editor and add the following lines _before_ the line with a comment which starts with "Add RVM to PATH for scripting". Change the ruby folder name according to the version you have installed.
++
+----
+export GEM_HOME="~/.rvm/gems/ruby-2.4.0"
+export GEM_PATH="~/.rvm/gems/ruby-2.4.0:~/.rvm/gems/ruby-2.4.0@global"
+export PATH="~/.rvm/gems/ruby-2.4.0/bin:~/.rvm/gems/ruby-2.4.0@global/bin:~/.rvm/rubies/ruby-2.4.0/bin:$PATH"
+----
+. You may want to close the console and open a new one at this point to put the changes in `\~/.bashrc` into effect. Alternatively, you can reload the file this way:
++
+----
+source ~/.bashrc
+----
+. Make sure RVM is properly installed with the following command:
++
+----
+rvm --version
+----
+. Make sure Ruby is properly installed with the following command:
++
+----
+ruby --version
+----
+. Make sure Ruby Gems are properly installed with the following command:
++
+----
+gem --version
+----
+. Install the Asciidoctor Ruby gem via this command:
++
+----
+gem install asciidoctor
+----
+. Once finished, check that everything is fine with:
++
+----
+asciidoctor --version
+----
+. Install the Bundler Ruby gem via this command:
++
+----
+gem install bundler
+----
+. As usual, check that the component has been installed:
++
+----
+bundle --version
+----
+. Next, we are going to install Apache Maven. This will take a bit, because Java Virtual Machine needs to be installed in the process if it's not already installed. Fortunately, the command we are going to use, `apt-get`, is a wonderful piece of software which keeps track of all the dependencies for you. In the console just run:
++
+---
+sudo apt-get install mvn
+---
+. Edit again your `\~/.bashrc` file and add the following line wherever you want.
++
+----
+export JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64/jre"
+----
+. Reload your `\~/.bashrc` again, like we did before.
+. Run the following command to check the Java version (be careful here; the `-version` flag has only one dash, unlike the other version checking command flags, which have two):
++
+----
+java -version
+----
+. Now check Maven installation:
++
+----
+mvn --version
+----
+. Clone or download the https://github.com/asciidoctor/asciidoctor-stylesheet-factory[Asciidoctor Stylesheet Factory] repo in a location of your choice, say `[$STYLESHEET_FACTORY]`.
+. Navigate to `[$STYLESHEET_FACTORY]` and run the following command to install http://sass-lang.com/guide[SASS] and http://compass-style.org/[Compass] in order to compile the project stylesheets:
++
+----
+bundle install
+----
+. Everything should be fine with these two commands spilling out the corresponding versions:
++
+----
+sass --version
+compass --version
+----
+
+And that's it. Now you are ready to compile the guide.
+
+
+== Compiling the guide
 
 Let's say our guide repo is cloned in the folder `[$MODDING_NEVER_CHANGES_VOL_2]`, and the stylesheet factory repo is cloned in the folder `[$STYLESHEET_FACTORY]`. In order to compile the guide, you just need to navigate to `[$MODDING_NEVER_CHANGES_VOL_2]` and run the bash script `build-doc`. This script performs the following steps:
 
@@ -18,5 +128,3 @@ Let's say our guide repo is cloned in the folder `[$MODDING_NEVER_CHANGES_VOL_2]
 . Copies back the CSS file to the guide folder:
 * `Modding-never-changes-vol-2.css` &rarr; `[$MODDING_NEVER_CHANGES_VOL_2/src/main/resources/styles]`.
 . Runs Maven using the command `mvn` to compile the source Asciidoc files into the HTML5 product, which will be placed in a ZIP file inside the folder `[$MODDING_NEVER_CHANGES_VOL_2/build]`.
-
-Ideally, each and every step could be performed by Maven, using the right plugins (take a look at the file `pom.xml` inside `[$MODDING_NEVER_CHANGES_VOL_2]`). However, the Windows Subsystem for Linux (WSL) is still in beta, lacking certain features, like process spawning, necessary to run the compilation process with Compass. Thus, the need for a bash script.
