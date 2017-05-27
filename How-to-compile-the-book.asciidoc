@@ -1,6 +1,6 @@
 == First things first
 
-In order to compile the book you will need a viable \*nix system. I am using https://msdn.microsoft.com/commandline/wsl/about[Bash on Ubuntu on Windows] under Windows 10 to get the job done.
+In order to compile the book you will need a viable *nix system. I am using https://msdn.microsoft.com/commandline/wsl/about[Bash on Ubuntu on Windows] under Windows 10 to get the job done.
 
 You can follow https://www.herebedragons.io/bashing-windows[this guide about installing WSL (Windows Subsystem for Linux)] by Jan De Dobbeleer to put the environment up and running.
 
@@ -33,14 +33,14 @@ gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB8
 \curl -sSL https://get.rvm.io | bash -s stable --ruby
 ----
 . Take note of the Ruby version installed. As of this writing, the latest version is 2.4.0.
-. Edit your `\~/.bashrc` file with your favorite text editor and add the following lines _before_ the line with a comment which starts with "Add RVM to PATH for scripting". Change the ruby folder name according to the version you have installed.
+. Edit your `~/.bashrc` file with your favorite text editor and add the following lines _before_ the line with a comment which starts with "Add RVM to PATH for scripting". Change the ruby folder name according to the version you have installed.
 +
 ----
 export GEM_HOME="~/.rvm/gems/ruby-2.4.0"
 export GEM_PATH="~/.rvm/gems/ruby-2.4.0:~/.rvm/gems/ruby-2.4.0@global"
 export PATH="~/.rvm/gems/ruby-2.4.0/bin:~/.rvm/gems/ruby-2.4.0@global/bin:~/.rvm/rubies/ruby-2.4.0/bin:$PATH"
 ----
-. You may want to close the console and open a new one at this point to put the changes in `\~/.bashrc` into effect. Alternatively, you can reload the file this way:
+. You may want to close the console and open a new one at this point to put the changes in `~/.bashrc` into effect. Alternatively, you can reload the file this way:
 +
 ----
 source ~/.bashrc
@@ -85,12 +85,12 @@ bundle --version
 ---
 sudo apt-get install mvn
 ---
-. Edit again your `\~/.bashrc` file and add the following line wherever you want.
+. Edit again your `~/.bashrc` file and add the following line wherever you want.
 +
 ----
 export JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64/jre"
 ----
-. Reload your `\~/.bashrc` again, like we did before.
+. Reload your `~/.bashrc` again, like we did before.
 . Run the following command to check the Java version (be careful here; the `-version` flag has only one dash, unlike the other version checking command flags, which have two):
 +
 ----
