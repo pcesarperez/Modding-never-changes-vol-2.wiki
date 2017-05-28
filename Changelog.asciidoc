@@ -1,3 +1,7 @@
+== (v0.4.5) [28/05/2017] Added sub-chapter "Tweaking the INI files".
+
+There was no such chapter in the original guide, so I have had to write all the chapter from scratch. It's been a bit difficult due to the time I have been away from the guide, but the effort has proven worthy.
+
 == (v0.4.4) [22/01/2017] Added sub-chapter "Cleaning up the master files".
 
 This has been a long chapter.
