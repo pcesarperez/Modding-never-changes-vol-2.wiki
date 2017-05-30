@@ -1,3 +1,7 @@
+== (v0.4.6) [30/05/2017] Added sub-chapter "You don't want the Ink Spots to stutter, do you?"
+
+Another brand new, unplanned chapter. I found out that the sound libraries bundled with the game may cause stuttering, so I replaced them with files from UPDATED Unofficial Fallout 3 Patch.
+
 == (v0.4.5) [28/05/2017] Added sub-chapter "Tweaking the INI files".
 
 There was no such chapter in the original guide, so I have had to write all the chapter from scratch. It's been a bit difficult due to the time I have been away from the guide, but the effort has proven worthy.
