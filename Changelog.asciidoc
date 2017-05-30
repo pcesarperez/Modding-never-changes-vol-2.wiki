@@ -1,4 +1,10 @@
-== (v0.4.6) [30/05/2017] Added sub-chapter "You don't want the Ink Spots to stutter, do you?"
+== (v0.4.7) [31/05/2017] Added sub-chapter "Patching the game".
+
+We have installed our first mod using Mod Organizer! FUCK YEAH!
+
+The mod is the unofficial patch, and it allows us to run the game under Windows 7 or higher. The chapter is a bit tedious, but it builds the necessary skills to mod the shit out of _Fallout 3_.
+
+== (v0.4.6) [30/05/2017] Added sub-chapter "You don't want the Ink Spots to stutter, do you?".
 
 Another brand new, unplanned chapter. I found out that the sound libraries bundled with the game may cause stuttering, so I replaced them with files from UPDATED Unofficial Fallout 3 Patch.
 
