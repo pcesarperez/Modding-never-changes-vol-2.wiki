@@ -1,6 +1,10 @@
+== (v0.4.9) [04/06/2017] Added sub-chater "Setting up the foundation for our modding"
+
+Relocated chapter, partly copied from vol. 1. This chapter is about running the game through FOSE using MO. More interesting things to come yet!
+
 == (v0.4.8) [04/06/2017] Added sub-chapter "Enabling back Steam Overlay"
 
-This is a chapter-in-the-middle. I found out about enabling Steam Overlay back in the game, and I couldn't let it pass. Now, you can activate Steam Overlay while in-game by pressing kbd:[Shift] and kbd:[Tab], as usual.
+This is a chapter-in-the-middle. I found out about enabling Steam Overlay back in the game, and I couldn't let it pass. Now, you can activate Steam Overlay while in-game by pressing `Shift` and `Tab`, as usual.
 
 == (v0.4.7) [31/05/2017] Added sub-chapter "Patching the game".
 
