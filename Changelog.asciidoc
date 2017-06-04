@@ -1,3 +1,7 @@
+== (v0.4.10) [04/06/2017] Added sub-chapter "Where the fuck is the tilde key, anyway?"
+
+I have added a small sub-chapter, not present in the vol. 1, about how to remap the key to fire up the console.
+
 == (v0.4.9) [04/06/2017] Added sub-chater "Setting up the foundation for our modding"
 
 Relocated chapter, partly copied from vol. 1. This chapter is about running the game through FOSE using MO. More interesting things to come yet!
