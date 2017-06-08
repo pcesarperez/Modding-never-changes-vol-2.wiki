@@ -1,3 +1,7 @@
+== (v0.4.12) [08/06/2017] Added sub-chapter "Crash Test Dummies will have a hard time here".
+
+This is a brand new chapter, written from scratch. It's interesting because we are introducing the concepts of structure rearranging and mod merging at once.
+
 == (v0.4.11) [07/06/2017] Minor modifications in sub-chapter "Where the fuck is the tilde key, anyway?".
 
 I realized that the `F4` standard keybinding will collide later with CASM, so I have changed it to `F11`, which is the key I have been using all along, after all.
