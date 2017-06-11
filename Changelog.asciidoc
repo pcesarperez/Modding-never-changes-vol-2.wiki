@@ -1,3 +1,7 @@
+== (v0.4.14) [11/06/2017] Added sub-chapter "Saving games the right way".
+
+I have used an anecdote which I usually share with my friends to illustrate the evil details which differentiate solid saving mechanics from a savegame hell. The chapter does not resemble much to its vol. 1 counterpart.
+
 == (v0.4.13) [11/06/2017] Added sub-chapter "Fake fill-screen mode".
 
 This chapter has been reworked from the vol. 1 version because we are using a different approach (a FOSE plugin, in this case). This version works like a charm, at least with Windows 10 Creators Update (no more damned taskbar in the foreground).
