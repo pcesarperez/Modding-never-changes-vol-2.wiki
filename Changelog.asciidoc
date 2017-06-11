@@ -1,3 +1,7 @@
+== (v0.4.13) [11/06/2017] Added sub-chapter "Fake fill-screen mode".
+
+This chapter has been reworked from the vol. 1 version because we are using a different approach (a FOSE plugin, in this case). This version works like a charm, at least with Windows 10 Creators Update (no more damned taskbar in the foreground).
+
 == (v0.4.12) [08/06/2017] Added sub-chapter "Crash Test Dummies will have a hard time here".
 
 This is a brand new chapter, written from scratch. It's interesting because we are introducing the concepts of structure rearranging and mod merging at once.
