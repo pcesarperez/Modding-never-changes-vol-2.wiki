@@ -83,7 +83,7 @@ bundle --version
 . Next, we are going to install Apache Maven. This will take a bit, because Java Virtual Machine needs to be installed in the process if it's not already installed. Fortunately, the command we are going to use, `apt-get`, is a wonderful piece of software which keeps track of all the dependencies for you. In the console just run:
 +
 ----
-sudo apt-get install mvn
+sudo apt-get install maven
 ----
 . Edit again your `~/.bashrc` file and add the following line wherever you want.
 +
