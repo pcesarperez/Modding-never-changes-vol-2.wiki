@@ -1,3 +1,7 @@
+== (v0.4.18) [15/08/2017] Added sub-chapter "Indulging your Diogenes Syndrome".
+
+A brand-new chapter about collision meshes, with no counterpart in the vol. 1.
+
 == (v0.4.17) [14/08/2017] Added sub-chapter "A bunch of unrelated fixes".
 
 This has been a long and boring chapter, with several small mods which fixes several unrelated aspects of the game.
@@ -36,7 +40,7 @@ I realized that the `F4` standard keybinding will collide later with CASM, so I 
 
 I have added a small sub-chapter, not present in the vol. 1, about how to remap the key to fire up the console.
 
-== (v0.4.9) [04/06/2017] Added sub-chater "Setting up the foundation for our modding".
+== (v0.4.9) [04/06/2017] Added sub-chapter "Setting up the foundation for our modding".
 
 Relocated chapter, partly copied from vol. 1. This chapter is about running the game through FOSE using MO. More interesting things to come yet!
 
@@ -130,7 +134,7 @@ We have a new sub-chapter explaining how to install xEdit to manage the game plu
 
 == (v0.31) [27/12/2016] Added sub-chapter about LOOT.
 
-We have finished the first sub-chapter in the chapter "Installing the tools". This chapter is about LOOT, the Load Order Optimisation Tools.
+We have finished the first sub-chapter in the chapter "Installing the tools". This chapter is about LOOT, the Load Order Optimization Tools.
 
 == (v0.3) [27/12/2016] Added chapter "Installing the game".
 
