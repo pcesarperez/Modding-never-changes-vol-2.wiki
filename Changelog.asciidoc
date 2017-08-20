@@ -1,3 +1,7 @@
+== (v0.4.21) [20/08/2017] Added sub-chapter "Punxsutawney Phil is not alive anymore".
+
+Once again, this chapter has been recycled from its vol. 1 counterpart. However, I have added a few lines and improved the screenshots to offer a better understanding of what you get with the customized saved game.
+
 == (v0.4.20) [20/08/2017] Added sub-chapter "Adopt an useless rock today!".
 
 This chapter has been partly recycled from its vol. 1 counterpart. The actual installation is different, of course, but the introduction text is the same (it was brilliant already, so, why touch it?).
