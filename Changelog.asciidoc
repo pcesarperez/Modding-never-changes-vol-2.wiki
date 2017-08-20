@@ -1,3 +1,7 @@
+== (v0.4.20) [20/08/2017] Added sub-chapter "Adopt an useless rock today!".
+
+This chapter has been partly recycled from its vol. 1 counterpart. The actual installation is different, of course, but the introduction text is the same (it was brilliant already, so, why touch it?).
+
 == (v0.4.19) [15/08/2017] Added sub-chapter "I can see clearly now".
 
 This chapter has been extracted and expanded from a former chapter in vol. 1 about making the game look better. It has more to do with performance, though.
