@@ -1,3 +1,13 @@
+== (v0.4.22) [26/08/2017] Added sub-chapter "Creating a merged patch".
+
+This has been a difficult (and interesting) chapter.
+
+When I first quick-installed all the mods in this guide, I didn't create any merged (or bashed) patch, so all I knew of them were highly hypothetical.
+
+I have had to get down to work with the creation of the merged patch to know exactly how to do it. In fact, I have divided the chapter in two lesser chapters, one intended to create your own merged patch, and the other intended to use a pre-packaged merged patch I will provide.
+
+Each major DEFCON chapter will have a brief "install the pre-packaged merged patch" sub-chapter at the end, linking to the sub-chapter explaining how to create your own merged patch, if you need to.
+
 == (v0.4.21) [20/08/2017] Added sub-chapter "Punxsutawney Phil is not alive anymore".
 
 Once again, this chapter has been recycled from its vol. 1 counterpart. However, I have added a few lines and improved the screenshots to offer a better understanding of what you get with the customized saved game.
