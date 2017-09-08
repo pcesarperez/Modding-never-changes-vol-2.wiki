@@ -1,3 +1,9 @@
+== (v0.5.0) [08/09/2017] Added DEFCON 02 chapter introduction.
+
+I am pretty excited with this chapter because we will have our first visible mods, vastly improving the user interface.
+
+The chapter introduction is short and it gets right to the point. At least, I hope so.
+
 == (v0.4.24) [04/09/2017] Added sub-chapter "Chapter recap".
 
 I have added a small chapter with a quick recap of the DEFCON 01 major chapter. This chapter was not planned, but I thought it would be nice to have an informative chapter which linked the DEFCON 01 and DEFCON 02 chapters, even if you decide to stop modding the game at this point.

@@ -23,7 +23,7 @@ Milestone 6 (done)::
 Milestone 7 (done)::
 *(v0.4.x)* Write chapter *DEFCON 01 (Bug Fixes and Performance)*.
 
-Milestone 8::
+Milestone 8 (in progress)::
 *(v0.5.x)* Write chapter *DEFCON 02 (User Interface)*.
 
 Milestone 9::
