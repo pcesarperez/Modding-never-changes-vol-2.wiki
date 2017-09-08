@@ -1,3 +1,7 @@
+== (v0.5.1) [08/09/2017] Added sub-chapter "Creating the profile"
+
+There is a limited number of possible ways to describe how to create a profile in MO without repeating myself, and I strive not to run out of them just at the beginning so... Copy and paste it is.
+
 == (v0.5.0) [08/09/2017] Added DEFCON 02 chapter introduction.
 
 I am pretty excited with this chapter because we will have our first visible mods, vastly improving the user interface.
