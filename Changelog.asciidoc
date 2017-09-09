@@ -1,4 +1,10 @@
-== (v0.5.1) [08/09/2017] Added sub-chapter "Creating the profile"
+== (v0.5.2) [09/09/2017] Added sub-chapter "Cooperate, or else!".
+
+This is a transitional chapter, although vital for the rest of the mods in the major DEFCON 02 chapter.
+
+I prefer to install UIO first and then the rest of the mods, because it _should_ be the natural, cumulative way of things, befitting the ongoing nature of this guide.
+
+== (v0.5.1) [08/09/2017] Added sub-chapter "Creating the profile".
 
 There is a limited number of possible ways to describe how to create a profile in MO without repeating myself, and I strive not to run out of them just at the beginning so... Copy and paste it is.
 
