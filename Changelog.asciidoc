@@ -1,3 +1,9 @@
+== (v0.5.5) [10/09/2017] Added sub-chapter "Face-washing the HUD".
+
+The modding process we have performed has not been very impressive because all the things we have done work under the hood. In this chapter we are starting to see real differences in the look of the game. The user interface has changed dramatically, improving the user experience.
+
+This has been a long chapter, by the way, but I like the way it looks. I think it's solid and thorough.
+
 == (v0.5.4) [10/09/2017] Added blocks with stacking and load order at the end of each modding chapter.
 
 I didn't feel comfortable with the links to the load order scattered through the text. They weren't easy to spot, and at a certain point, I needed to add _both_ stacking order and load order links.
