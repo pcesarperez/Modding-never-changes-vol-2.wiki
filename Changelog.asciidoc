@@ -1,3 +1,7 @@
+== (v0.5.3) [10/09/2017] Converted several paragraphs into tips.
+
+There were several paragraphs related to videos and additional stuff that were suitable to be tip blocks (a kind of admonition block in Asciidoctor). I have converted them to align the text with the convention guidelines I myself wrote at the beginning.
+
 == (v0.5.2) [09/09/2017] Added sub-chapter "Cooperate, or else!".
 
 This is a transitional chapter, although vital for the rest of the mods in the major DEFCON 02 chapter.
