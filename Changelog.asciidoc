@@ -1,3 +1,7 @@
+== (v0.5.9) [08/10/2017] Added sub-chapter "Bashing and merging all together (again)".
+
+This has been an easy one. All I had to do was to pre-package the patches with FOMOD structure, and install them automatically.
+
 == (v0.5.8) [08/10/2017] Added sub-chapter "A better feeling of immersion".
 
 A small chapter mostly recycled from the vol. 1, with a few additions.
