@@ -1,3 +1,7 @@
+== (v0.5.8) [08/10/2017] Added sub-chapter "A better feeling of immersion".
+
+A small chapter mostly recycled from the vol. 1, with a few additions.
+
 == (v0.5.7) [08/10/2017] Added sub-chapter "Rearranging your HUD".
 
 The old chapter was much more succinct. The mod installed allows to rearrange the HUD elements any way we like.
