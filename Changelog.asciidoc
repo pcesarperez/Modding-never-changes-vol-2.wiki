@@ -1,3 +1,7 @@
+== (v0.5.7) [08/10/2017] Added sub-chapter "Rearranging your HUD".
+
+The old chapter was much more succinct. The mod installed allows to rearrange the HUD elements any way we like.
+
 == (v0.5.6) [24/09/2017] Added sub-chapter "Deadshot would be proud of you".
 
 An old chapter written from scratch, with two mods which change the way the crosshair looks.
