@@ -1,3 +1,9 @@
+== (v0.6.0) [11/10/2017] Added DEFCON 03 chapter introduction
+
+I am wondering how on Earth I am going to write something shiny and smartass-ish at the beginning of each major DEFCON chapter.
+
+I guess I will have to think of something. Let's stay focused, though.
+
 == (v0.5.10) [08/10/2017] Added sub-chapter "Chapter recap".
 
 Well, this is it. The DEFCON 02 major chapter is finished. Time to move to the DEFCON 03 major chapter.
