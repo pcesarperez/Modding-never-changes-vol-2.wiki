@@ -1,3 +1,7 @@
+== (v0.6.1) [11/10/2017] Added sub-chapter "Creating the profile".
+
+Copy and paste is the way to go. You get no surprises here.
+
 == (v0.6.0) [11/10/2017] Added DEFCON 03 chapter introduction
 
 I am wondering how on Earth I am going to write something shiny and smartass-ish at the beginning of each major DEFCON chapter.
