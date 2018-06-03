@@ -1,3 +1,9 @@
+== (v0.6.2) [03/06/2018] Added sub-chapter "Let there be light!".
+
+Eight months. Eight months without a single commit. I've had some personal difficult times, but I am back in the game. It's about fucking time.
+
+There was a chapter in the first guide about lighting, but I decided to write this one from scratch. I need some muscle-training to get back on track.
+
 == (v0.6.1) [11/10/2017] Added sub-chapter "Creating the profile".
 
 Copy and paste is the way to go. You get no surprises here.
