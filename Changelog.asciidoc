@@ -1,3 +1,7 @@
+== (v0.6.3) [17/06/2018] Added sub-chapter "For the achievement junkie in you".
+
+This chapter has been recycled from its Vol. 1 version, correcting the assumption that you would have to start a fresh game to get your achievements logged.
+
 == (v0.6.2) [03/06/2018] Added sub-chapter "Let there be light!".
 
 Eight months. Eight months without a single commit. I've had some personal difficult times, but I am back in the game. It's about fucking time.
