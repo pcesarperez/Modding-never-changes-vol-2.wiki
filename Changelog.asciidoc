@@ -6,7 +6,7 @@ In fact, I have been able to produce a PDF version of the guide! Furthermore, th
 
 * Remote images were not properly linked in the document.
 * There was a lost image in the first appendix.
-* We were using the `&rarr;` entity instead of the `->` shortcut.
+* We were using the `&amp;rarr;` entity instead of the `->` shortcut.
 * All the images had incorrect captions, which should have been surrounded by double-quotes.
 
 == (v0.6.3) [17/06/2018] Added sub-chapter "For the achievement junkie in you".
