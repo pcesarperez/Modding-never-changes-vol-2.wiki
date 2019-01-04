@@ -1,6 +1,6 @@
 == First things first
 
-In order to compile the book you will need a viable \*nix system. I am using https://msdn.microsoft.com/commandline/wsl/about[Bash on Ubuntu on Windows] under Windows 10 to get the job done.
+In order to compile the book you will need a viable \\*nix system. I am using https://msdn.microsoft.com/commandline/wsl/about[Bash on Ubuntu on Windows] under Windows 10 to get the job done.
 
 You can follow https://www.herebedragons.io/bashing-windows[this guide about installing WSL (Windows Subsystem for Linux)] by Jan De Dobbeleer to put the environment up and running.
 
