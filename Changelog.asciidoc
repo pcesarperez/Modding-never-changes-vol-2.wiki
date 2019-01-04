@@ -1,3 +1,16 @@
+== (v0.6.6) [04/01/2019]  Added sub-chapter "Everything depends on the point of view".
+
+It's been a long time without a new sub-chapter, and I just realized
+that this book has been two years in the making.
+
+Two fucking years.
+
+Well, there's a lot of work to do, so let's get rid of distractions.
+
+This chapter has been an easy one (or it should have been, provided that
+I had had my muscle memory well honed). It's just about two fixes in 1st
+and 3rd person view. No big deal, but it's good to be back in the game.
+
 == (v0.6.5) [04/01/2019] Rounding up the Gradle build system.
 
 I have finished the build script to compile the book using Gradle. The finished script performs all the tasks previously done with Maven and a bit of bash tinkering.
