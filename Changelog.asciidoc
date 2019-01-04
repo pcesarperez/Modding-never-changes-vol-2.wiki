@@ -1,3 +1,9 @@
+== (v0.6.5) [04/01/2019] Rounding up the Gradle build system.
+
+I have finished the build script to compile the book using Gradle. The finished script performs all the tasks previously done with Maven and a bit of bash tinkering.
+
+However, there are some unfinished bits (versioning, HTML file renaming, etc.), but these are thing that could be taken care of later.
+
 == (v0.6.4) [02/01/2019] Experimental Gradle build system.
 
 This is mostly a technical version. I have added a build script to be used with Gradle and, oh, my, it's working flawlessly.
