@@ -1,6 +1,6 @@
 == First things first
 
-In order to compile the book you will need a viable *nix system. I am using https://msdn.microsoft.com/commandline/wsl/about[Bash on Ubuntu on Windows] under Windows 10 to get the job done.
+In order to compile the book you will need a viable *nix system. I am using https://msdn.microsoft.com/commandline/wsl/about[Ubuntu on Windows] under Windows 10 to get the job done.
 
 You can follow https://www.herebedragons.io/bashing-windows[this guide about installing WSL (Windows Subsystem for Linux)] by Jan De Dobbeleer to put the environment up and running.
 
@@ -9,122 +9,344 @@ You can follow https://www.herebedragons.io/bashing-windows[this guide about ins
 
 Several tools are used to compile the guide into HTML5 (as of this writing, these are the version numbers; your mileage may vary):
 
-* https://rvm.io[Ruby Version Manager] (RVM), version 1.29.1.
-* https://www.ruby-lang.org[Ruby] 2.4.0, installed through RVM.
+* https://rvm.io[Ruby Version Manager] (RVM), version 1.29.7.
+* https://www.ruby-lang.org[Ruby] 2.6.0, installed through RVM.
 * https://rubygems.org/gems/asciidoctor[Asciidoctor Ruby gem], version 1.5.5.
-* https://maven.apache.org[Apache Maven], version 3.3.9.
-* https://rubygems.org/gems/bundler[Bundler Ruby Gem], version 1.15.0.
-* https://github.com/asciidoctor/asciidoctor-stylesheet-factory[Asciidoctor Stylesheet Factory].
+* https://gradle.org[Gradle], version 5.0.
+* https://rubygems.org/gems/bundler[Bundler Ruby Gem], version 2.0.1.
 
 
 == Environment setup
 
-Once you have WSL installed, these are the steps you need to perform in order to install the full toolset.
+=== Installing Ubuntu on Windows
 
-. Navigate to your home folder, via `cd` command.
-. Execute the following command to install the public key needed to run RVM:
+Take into account that this is a very personal setup. Follow this part of the guide if it suits you.
+
+. Install Ubuntu on Windows through the Microsoft App Store.
+. Open a command-line window using `Win` + `R` and writing `cmd`.
+. Check the installed Linux distributions (one of them should be "Ubuntu").
 +
+[source,bash]
 ----
-gpg --keyserver hkp://keys.gnupg.net --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3
+wslconfig /l
 ----
-. Install RVM along with the latest stable version of Ruby:
+. Set the default Linux distribution.
 +
+[source,bash]
 ----
-\curl -sSL https://get.rvm.io | bash -s stable --ruby
+wslconfig /setdefault Ubuntu
 ----
-. Take note of the Ruby version installed. As of this writing, the latest version is 2.4.0.
-. Edit your `~/.bashrc` file with your favorite text editor and add the following lines _before_ the line with a comment which starts with "Add RVM to PATH for scripting". Change the ruby folder name according to the version you have installed.
+. Check again the installed Linux distributions. Ubuntu should be marked as default.
+. Run your freshly minted Ubuntu environment using the command `ubuntu`. Your familiar Linux prompt should appear in your home folder.
+. Exit the Ubuntu environment using `Ctrl` + `D`.
+. Exit the command-line window using `exit`.
+. Open the settings dialog in ConEmu (`Win` + `Alt` + `P`).
+. Navigate to the option "Startup", sub-option "Tasks".
+. Add a new task (plus sign), with the following parameters:
+  * Name (text box to the left of the "Hotkey" box) should be "Ubuntu".
+  * In the arguments text box, write `ubuntu -new_console:P:"Monokai" -new_console:p5 -new_console:m:/mnt -new_console:t:"Ubuntu"`.
+. Run Ubuntu in a ConEmu tab.
+. Update the current distribution running the following commands.
 +
+[source,bash]
 ----
-export GEM_HOME="~/.rvm/gems/ruby-2.4.0"
-export GEM_PATH="~/.rvm/gems/ruby-2.4.0:~/.rvm/gems/ruby-2.4.0@global"
-export PATH="~/.rvm/gems/ruby-2.4.0/wrappers:~/.rvm/gems/ruby-2.4.0@global/wrappers:~/.rvm/rubies/ruby-2.4.0/bin:$PATH"
+sudo apt-get update
+sudo apt-get upgrade
+sudo apt-get dist-upgrade
+sudo apt-get autoremove
 ----
-. You may want to close the console and open a new one at this point to put the changes in `~/.bashrc` into effect. Alternatively, you can reload the file this way:
+. Install `screenfetch`.
 +
+[source,bash]
 ----
-source ~/.bashrc
+sudo apt install screenfetch
 ----
-. Make sure RVM is properly installed with the following command:
+. The current version of `screenfetch` https://github.com/KittyKatt/screenFetch/issues/584[is somewhat broken], so we need to grab https://raw.githubusercontent.com/KittyKatt/screenFetch/master/screenfetch-dev[the current dev version] and replace the contents of the script in `/usr/bin/screenfetch`.
+. Add the following line to your `~/.profile` file.
 +
+[source,bash]
 ----
-rvm --version
+screenfetch
 ----
-. Make sure Ruby is properly installed with the following command:
+. Create the file `~/.bash_aliases` with the following content:
 +
+[source,bash]
 ----
-ruby --version
+alias dir='ls -laF --color'
 ----
-. Make sure Ruby Gems are properly installed with the following command:
+. Create the SSH keys needed to clone the repository (change the email address).
 +
+[source,bash]
 ----
-gem --version
+ssh-keygen -t rsa -b 4096 -C "pcesarperez@gmail.com"
 ----
-. Install the Asciidoctor Ruby gem via this command:
+. Add the following lines to the file `~/.profile` to load the SSH keys at the beginning of each session.
 +
+[source,bash]
 ----
-gem install asciidoctor
+env=~/.ssh/agent.env
+
+agent_load_env () { test -f "$env" && . "$env" >| /dev/null ; }
+
+agent_start () {
+  (umask 077; ssh-agent >| "$env")
+  . "$env" >| /dev/null ; }
+
+agent_load_env
+
+# agent_run_state: 0=agent running w/ key; 1=agent w/o key; 2= agent not running
+agent_run_state=$(ssh-add -l >| /dev/null 2>&1; echo $?)
+
+if [ ! "$SSH_AUTH_SOCK" ] || [ $agent_run_state = 2 ]; then
+  agent_start
+  ssh-add
+elif [ "$SSH_AUTH_SOCK" ] && [ $agent_run_state = 1 ]; then
+  ssh-add
+fi
+
+unset env
 ----
-. Once finished, check that everything is fine with:
+. Run again the Ubuntu console and check the message "Identity added: /home/adastra/.ssh/id_rsa (/home/adastra/.ssh/id_rsa)" at the top, before the prompt.
+
+=== Setting up SSH keys in GitHub
+
+In order to clone the source code hosted on GitHub, you need to setup the SSH keys we prepared in the previous section.
+
+. Copy the SSH key in `~/.ssh/id_rsa.pub` to the clipboard.
+. Browse to the GitHub page and login.
+. Click on your profile photo in the upper right corner and select "Settings".
+. Select "SSH and GPG keys" in the navigation menu to the left.
+. Click on the button "New SSH key".
+. Give a meaningful name to the key in the "Title" text box and paste the contents of the clipboard in the "Key" text box.
+. Back to the command line tab in ConEmu, test the SSH connection.
 +
+[source,bash]
 ----
-asciidoctor --version
+ssh -T git@github.com
 ----
-. Install the Bundler Ruby gem via this command:
+. After confirming the addition of the SSH key, you should see the message "Hi pcesarperez! You've successfully authenticated, but GitHub does not provide shell access.".
+. Clone the repository.
 +
+[source,bash]
 ----
-gem install bundler
+git clone git@github.com:pcesarperez/Modding-never-changes-vol-2.git
 ----
-. As usual, check that the component has been installed:
+. Create a `~/.gitconfig` file with the following content (changing name and email, of course):
 +
+[source,properties]
 ----
-bundle --version
+[core]
+    editor = /usr/bin/vim
+[user]
+    name = pcesarperez
+    email = pcesarperez@gmail.com
+[push]
+    default = simple
 ----
-. Next, we are going to install Apache Maven. This will take a bit, because Java Virtual Machine needs to be installed in the process if it's not already installed. Fortunately, the command we are going to use, `apt-get`, is a wonderful piece of software which keeps track of all the dependencies for you. In the console just run:
+
+=== JDK setup
+
+We need the JDK installed in order to run Gradle and Maven.
+
+. We will install the JDK https://www.digitalocean.com/community/tutorials/how-to-install-java-with-apt-on-ubuntu-18-04[following this guide]. First, we need to install the JRE.
 +
+[source,bash]
 ----
-sudo apt-get install maven
+sudo apt install default-jre
 ----
-. Edit again your `~/.bashrc` file and add the following line wherever you want.
+. Check the Java version:
 +
-----
-export JAVA_HOME="/usr/lib/jvm/java-8-openjdk-amd64/jre"
-----
-. Reload your `~/.bashrc` again, like we did before.
-. Run the following command to check the Java version (be careful here; the `-version` flag has only one dash, unlike the other version checking command flags, which have two):
-+
+[source,bash]
 ----
 java -version
 ----
-. Now check Maven installation:
+. Next, we need to install the JDK.
 +
+[source,bash]
 ----
-mvn --version
+sudo apt install default-jdk
 ----
-. Clone or download the https://github.com/asciidoctor/asciidoctor-stylesheet-factory[Asciidoctor Stylesheet Factory] repo in a location of your choice, say `[$STYLESHEET_FACTORY]`.
-. Navigate to `[$STYLESHEET_FACTORY]` and run the following command to install http://sass-lang.com/guide[SASS] and http://compass-style.org/[Compass] in order to compile the project stylesheets:
+. Check the JDK version.
 +
+[source,bash]
 ----
-bundle install
+javac -version
 ----
-. Everything should be fine with these two commands spilling out the corresponding versions:
+. Grab the Java path. We should have just one JVM installed (for example, in `/usr/lib/jvm/java-11-openjdk-amd64/`).
 +
+[source,bash]
 ----
-sass --version
-compass --version
+sudo update-alternatives --config java
+----
+. Create the `JAVA_HOME` environment variable in `/etc/environment`.
++
+[source,bash]
+----
+JAVA_HOME="/usr/lib/jvm/java-11-openjdk-amd64/bin/"
+----
+. Reload the file to setup `JAVA_HOME`.
++
+[source,bash]
+----
+source /etc/environment
 ----
 
-And that's it. Now you are ready to compile the guide.
+=== Compiling tools
+
+These tools are necessary to compile the book.
+
+. Install `zip` and `unzip`.
++
+[source,bash]
+----
+sudo apt install zip
+----
+. Install https://sdkman.io/[SDKMAN!].
++
+[source,bash]
+----
+curl -s "https://get.sdkman.io" | bash
+----
+. Add SDKMAN! to the path.
++
+[source,bash]
+----
+source "$HOME/.sdkman/bin/sdkman-init.sh"
+----
+. Check SDKMAN! version.
++
+[source,bash]
+----
+sdk version
+----
+. Install Maven.
++
+[source,bash]
+----
+sdk install maven
+----
+. Check Maven version.
++
+[source,bash]
+----
+mvn -version
+----
+. Install Gradle.
++
+[source,bash]
+----
+sdk install gradle
+----
+. Check Gradle version.
++
+[source,bash]
+----
+gradle -v
+----
+. Install AsciidoctorJ.
++
+[source,bash]
+----
+sdk install asciidoctorj
+----
+. Check AsciidoctorJ version.
++
+[source,bash]
+----
+asciidoctorj --version
+----
+. Install gnupg2.
++
+[source,bash]
+----
+sudo apt install gnupg2
+----
+. Install GPG keys for https://rvm.io/[RVM]. If it fails the first time, due to a `dirmngr` error, try again.
++
+[source,bash]
+----
+gpg2 --recv-keys 409B6B1796C275462A1703113804BB82D39DC0E3 7D2BAF1CF37B13E2069D6956105BD0E739499BDB
+----
+. Install RVM.
++
+[source,bash]
+----
+\curl -sSL https://get.rvm.io | bash -s stable
+----
+. Finish RVM installation.
++
+[source,bash]
+----
+source /home/adastra/.rvm/scripts/rvm
+----
+. Check RVM version.
++
+[source,bash]
+----
+rvm --version
+----
+. Check the latest known Ruby versions and jot down the version number you want to install.
++
+[source,bash]
+----
+rvm list known
+----
+. Install the desired version of Ruby. Go grab a cup of grog. This will take time.
++
+[source,bash]
+----
+rvm install 2.6.0
+----
+. Generate documentation for Ruby.
++
+[source,bash]
+----
+rvm docs generate-ri
+----
+. Check Ruby version.
++
+[source,bash]
+----
+ruby --version
+----
+. Check Gem version.
++
+[source,bash]
+----
+gem --version
+----
+. Install the Bundler Ruby gem.
++
+[source,bash]
+----
+gem install bundler
+----
+. Check Bundler version.
++
+[source,bash]
+----
+bundle --version
+----
+
+And that's it. Now you are ready to compile the book.
 
 
-== Compiling the guide
+== Compiling the book
 
-Let's say our guide repo is cloned in the folder `[$MODDING_NEVER_CHANGES_VOL_2]`, and the stylesheet factory repo is cloned in the folder `[$STYLESHEET_FACTORY]`. In order to compile the guide, you just need to navigate to `[$MODDING_NEVER_CHANGES_VOL_2]` and run the bash script `build-doc`. This script performs the following steps:
+In order to compile the book, you just have to navigate to the root folder of the project and run the following command:
 
-. Copies the SASS files, used to generate the stylesheet, from `[$MODDING_NEVER_CHANGES_VOL_2/src/main/docs/sass]` into the corresponding folders in `[$STYLESHEET_FACTORY]`:
-* `Modding-never-changes-vol-2.scss` &rarr; `[$STYLESHEET_FACTORY/sass]`.
-* `_Modding-never-changes-vol-2.scss` &rarr; `[$STYLESHEET_FACTORY/sass/settings]`.
-. Compiles the stylesheet invoking the command `compass compile` into the `[$STYLESHEET_FACTORY]` folder. This generates the CSS file with the styles.
-. Copies back the CSS file to the guide folder:
-* `Modding-never-changes-vol-2.css` &rarr; `[$MODDING_NEVER_CHANGES_VOL_2/src/main/resources/styles]`.
-. Runs Maven using the command `mvn` to compile the source Asciidoc files into the HTML5 product, which will be placed in a ZIP file inside the folder `[$MODDING_NEVER_CHANGES_VOL_2/build]`.
+[source,bash]
+----
+./gradlew
+----
+
+This command fires up the compilation process using Gradle, which performs the following operations (all paths are relative to the project root folder):
+
+. Copies the SASS files, used to generate the stylesheet, from `[src/main/sass]` into the corresponding folders in `[stylesheet_factory]`:
+  * `Modding-never-changes-vol-2.scss` -> `[stylesheet_factory/sass]`.
+  * `_Modding-never-changes-vol-2.scss` -> `[stylesheet_factory/sass/settings]`.
+. Compiles the stylesheet invoking the command `compass compile` into the `[stylesheet_factory]` folder. This generates the CSS file with the styles.
+. Compiles the book using the Asciidoctor Gradle plugin. The contents will be written in `[build/docs/html5]` and `[build/docs/pdf]`.
+. Copies back the compiled CSS file from `[stylesheet_factory/styles]` to the build folder:
+  * `Modding-never-changes-vol-2.css` -> `[build/docs/html5/styles]`.
+  * `Modding-never-changes-vol-2.css` -> `[build/docs/pdf/styles]`.
