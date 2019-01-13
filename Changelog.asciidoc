@@ -1,3 +1,7 @@
+== (v0.6.9) [13/01/2019] Little fix to show images in GitHub version of documents.
+
+Due to the rearranging of the previous version, the book images are now found up a level. I fixed that in the main document so the GitHub version finds the images.
+
 == (v0.6.8) [13/01/2019] Major internal rearranging of chapters.
 
 The main project file was beginning to be a bit daunting to edit. More than three thousand lines of text, and I haven't finished DEFCON 03 chapter yet.
