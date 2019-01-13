@@ -1,3 +1,11 @@
+== (v0.6.8) [13/01/2019] Major internal rearranging of chapters.
+
+The main project file was beginning to be a bit daunting to edit. More than three thousand lines of text, and I haven't finished DEFCON 03 chapter yet.
+
+So, I decided to go modular, as in fully modular motherfuckers. I have split the main file in one file per chapter, regardless its depth (that is, level two chapters, like DEFCON ones, will have its own file, very much like level three sub-chapters).
+
+I have also temporarily removed the PDF version, because a) the images directory is now one level up the chain and b) the PDF generation is horribly slow (it takes 12 seconds to compile the book right now with HTML5 only, as opposed to 55 seconds with HTML5 and PDF).
+
 == (v0.6.7) [05/01/2019] Added sub-chapter "Cleaning up your faithful companion".
 
 This chapter was in the vol. 1, although I've chosen to write it from scratch. Nothing fancy here, except the Pip-Boy cleaner, which has a lot of possibilities. In the vol. 1 I remember using several of them (removing vintage artifacts, for example), but in this version I'll go with just the map tint removal. I've come to love the retro look.
