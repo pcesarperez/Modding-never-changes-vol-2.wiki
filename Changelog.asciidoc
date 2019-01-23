@@ -1,3 +1,7 @@
+== (v0.6.10) [23/01/2019] Added sub-chapter "You don't want to ask for directions".
+
+This is a mostly-recycled chapter from the vol. 1, although, as usual, the installation process is quite different in MO.
+
 == (v0.6.9) [13/01/2019] Little fix to show images in GitHub version of documents.
 
 Due to the rearranging of the previous version, the book images are now found up a level. I fixed that in the main document so the GitHub version finds the images.
