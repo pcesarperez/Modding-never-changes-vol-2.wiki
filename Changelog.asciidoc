@@ -1,3 +1,9 @@
+== (v0.6.12) [23/02/2019] Polished the initial chapters.
+
+I have polished a bit the initial chapters. I started writing this guide so long ago that some of the links were utterly outdated (specially regarding Vortex, the Nexus Mod Manager replacement).
+
+I have also updated all the links, switching `http` to `https`.
+
 == (v0.6.11) [27/01/2019] Added sub-chapter "If you are the kind of person who reads patient's leaflets...".
 
 This is a new sub-chapter with just one mod, so it has been an easy one.
