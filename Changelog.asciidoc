@@ -1,3 +1,7 @@
+== (v0.6.13) [23/02/2019] Minor correction in intro links.
+
+I have corrected several links in the intro chapters. Nothing fancy.
+
 == (v0.6.12) [23/02/2019] Polished the initial chapters.
 
 I have polished a bit the initial chapters. I started writing this guide so long ago that some of the links were utterly outdated (specially regarding Vortex, the Nexus Mod Manager replacement).
