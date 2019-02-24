@@ -1,3 +1,12 @@
+== (v0.6.14) [24/02/2019] Major update of DEFCON 00 chapter.
+
+I have reviewed the DEFCON 00 chapter, performing a thorough clean-up.
+
+* Links with `http` protocol have been updated to `https` where possible.
+* Outdated screenshots from xEdit integration with MO have been removed.
+* A problem with Wrye Flash which prevents the tool from starting in Windows 10 has been addressed.
+* Links to extra video resources have been provided where necessary.
+
 == (v0.6.13) [23/02/2019] Minor correction in intro links.
 
 I have corrected several links in the intro chapters. Nothing fancy.
